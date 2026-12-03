@@ -17,6 +17,7 @@ I was a reentry case manager. Most of the job was paperwork: notes after every s
 | **Forms with AI help** | Reads a paper form and fills the digital one, with hourly and daily usage limits and nothing stored from the upload. |
 | **Actions from team chat** | When teammates make a decision in chat ("let's move it to Thursday"), Inkra marks it quietly. One tap shows a plan card with a checkbox for each change; nothing happens until a person confirms, and the AI never posts in the conversation. Two-minute undo. |
 | **Permissions that grow with use** | Small nonprofits have people who wear several hats. Staff earn abilities through approved work instead of getting broad access on day one. |
+| **Scrybe Academy link (built, not yet deployed)** | When someone finishes a course in [Scrybe Academy](https://github.com/2ndChanceAI/scrybe-academy), a signed event marks the matching Inkra enrollment completed, so it counts in funder reports. Matched by exact email on one client only; never enrolls anyone; covered by 28 attack tests. |
 | **Pathways (in design)** | Milestone tracks like a Credit Pathway (secured card to regular card) where a bank or credit union partner can approve a step without Inkra ever storing account numbers, balances or credit reports. |
 
 ## Screenshots
@@ -45,7 +46,7 @@ All names and numbers below are demo data in a test organization.
 
 ## Security work
 
-- Row-level security on every table, with automated **attack tests** that try to break the rules (for example, 21 tests for earned permissions and 16 for chat privacy).
+- Row-level security on every table, with automated **attack tests** that try to break the rules (for example, 21 tests for earned permissions, 16 for chat privacy and 28 for the Scrybe Academy link).
 - Invite-only sign-up, per-person rate limits, CAPTCHA on web sign-in.
 - CI runs gitleaks, osv-scanner, semgrep, type checks and a release check that fails if test-only controls reach a production build.
 - Written plans for data handling, sessions, two-factor for admins and abuse limits.
@@ -57,7 +58,7 @@ React Native and Expo (iPhone, Android, web) · TypeScript · Supabase (Postgres
 ## Progress
 
 - 88+ commits and 46 pull requests since Nov 20, 2026
-- 19 database migrations and 7 server functions
+- 20 database migrations and 8 server functions (the newest pair is in review)
 - Status: in active development, not yet in production use
 
 ## Contact
