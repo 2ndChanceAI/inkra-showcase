@@ -2,7 +2,7 @@
 
 **Case management and team calls for nonprofits, where the AI stays off until everyone agrees to turn it on.**
 
-Inkra is the product I am building at [Scrybe Solutions](https://www.scrybesolutions.com). The source code is private while it is in active development; this page explains what it does and the decisions behind it. A walkthrough is available on request.
+Inkra is the product I am building at [Scrybe Solutions](https://www.scrybesolutions.com). The source code is private while it is in active development; this page explains what it does and the decisions behind it. A live walkthrough is available on request.
 
 ## The problem
 
@@ -18,6 +18,22 @@ I was a reentry case manager. Most of the job was paperwork: notes after every s
 | **Actions from team chat** | When teammates make a decision in chat ("let's move it to Thursday"), Inkra marks it quietly. One tap shows a plan card with a checkbox for each change; nothing happens until a person confirms, and the AI never posts in the conversation. Two-minute undo. |
 | **Permissions that grow with use** | Small nonprofits have people who wear several hats. Staff earn abilities through approved work instead of getting broad access on day one. |
 | **Pathways (in design)** | Milestone tracks like a Credit Pathway (secured card to regular card) where a bank or credit union partner can approve a step without Inkra ever storing account numbers, balances or credit reports. |
+
+## Screenshots
+
+All names and numbers below are demo data in a test organization.
+
+**Reports for funders:** people served, hours delivered and attendance by program
+![Reports](screenshots/01-reports.jpg)
+
+**Clients**
+![Clients](screenshots/02-clients.jpg)
+
+**Case notes in SOAP format**
+![Client notes](screenshots/03-client-notes.jpg)
+
+**Programs with sessions and attendance**
+![Program detail](screenshots/04-program-detail.jpg)
 
 ## Design decisions
 
